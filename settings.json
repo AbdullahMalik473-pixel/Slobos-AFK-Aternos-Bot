@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "robloxbadmash.aternos.me",
+    "port": 13834,
+    "version": "26.4",
     "try-creative": false
   },
   "position": {
